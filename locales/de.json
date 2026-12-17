@@ -172,15 +172,15 @@
 		"description": "Lösche alle Apps im Set-Text."
 	},
 	"light_mode": {
-		"message": "Light mode",
+		"message": "Heller Modus",
 		"description": "Light mode text."
 	},
 	"dark_mode": {
-		"message": "Dark mode",
+		"message": "Dunkler Modus",
 		"description": "Dark mode text."
 	},
 	"system_mode": {
-		"message": "System mode",
+		"message": "Systemmodus",
 		"description": "System mode text."
 	},
 	"general": {
