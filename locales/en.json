@@ -203,8 +203,30 @@
 		"message": "Loading...",
 		"description": "Loading text."
 	},
-	"appearance_color_mode_settings_text": {
-		"message": "Choose color mode (light/dark/system).",
+	"appearance_title": {
+		"message": "Color mode",
 		"description": "Appearance color mode setting text."
-	}
+	},
+	"images_title": {
+		"message": "Image collections",
+		"description": "Appearance image collection setting text."
+	},
+	"images_description": {
+		"message": "Select an image collection.",
+		"description": "Appearance image collection description."
+	},
+	"images_season_current": { "message": "Current season", "description": "Automatically select the current season." },
+	"images_season_spring": { "message": "Spring", "description": "Spring image collection." },
+	"images_season_summer": { "message": "Summer", "description": "Summer image collection." },
+	"images_season_autumn": { "message": "Fall", "description": "Fall image collection." },
+	"images_season_winter": { "message": "Winter", "description": "Winter image collection." },
+	"images_custom": { "message": "Custom collections", "description": "Custom Unsplash collections." },
+	"images_custom_label": { "message": "Unsplash collection IDs", "description": "Custom collection IDs label." },
+	"images_custom_help": { "message": "Enter up to 20 collection IDs, separated by commas.", "description": "Custom collection IDs help." },
+	"images_custom_invalid": { "message": "Enter 1 to 20 valid collection IDs using letters, numbers, hyphens or underscores.", "description": "Custom collection validation error." },
+	"images_save": { "message": "Save collections", "description": "Save custom collections." },
+	"images_storage_error": { "message": "Image settings could not be loaded or saved. Please try again.", "description": "Image settings storage error." },
+	"images_collections_error": { "message": "Additional collections could not be loaded.", "description": "Collection list error." },
+	"images_fetch_error": { "message": "The background image could not be loaded.", "description": "Image fetch error." },
+	"images_retry": { "message": "Try again", "description": "Retry loading collections." }
 }

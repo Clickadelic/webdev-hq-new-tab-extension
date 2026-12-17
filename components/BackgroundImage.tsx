@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { useImageStore } from "@/stores/use-image-store";
 
 import { cn } from "@/lib/utils";
+import { toast } from "sonner";
 
 interface BackgroundImageProps {
 	classNames?: string;
@@ -16,59 +17,54 @@ const BackgroundImage = ({ classNames, creditsPosition, children }: BackgroundIm
 	const [previewUrl, setPreviewUrl] = useState<string | null>(null);
 
 	useEffect(() => {
-		console.log("BackgroundImage effect running");
-		let canceled = false;
-		
-		console.log("Sending getRandomImage message to background script");
-		chrome.runtime.sendMessage({ action: "getRandomImage" }, (response) => {
-			if (canceled) return;
-			
-			console.log("Raw response from background:", response);
-			if (!response || response.error) {
-				console.error("Error loading image:", response?.error);
-				return;
-			}
-
-			try {
-				// Aus dem kompletten Response-Objekt die wichtigen Felder extrahieren:
-				const url = response.data?.urls?.raw || response.data?.urls?.full || response.data?.urls?.regular;
-				if (!url) {
-					console.error("No valid image URL received.");
+		let cancelRequest: (() => void) | undefined;
+		const loadImage = () => {
+			cancelRequest?.();
+			let canceled = false;
+			cancelRequest = () => { canceled = true; };
+			chrome.runtime.sendMessage({ action: "getRandomImage" }, response => {
+				if (canceled) return;
+				if (chrome.runtime.lastError || !response || response.error) {
+					console.error("Error loading image:", chrome.runtime.lastError?.message || response?.error);
+					toast.error(chrome.i18n.getMessage("images_fetch_error"));
 					return;
 				}
 
-				// Blurred low-res preview immediately to avoid a blank screen
-				const low = response.data?.urls?.small || response.data?.urls?.thumb;
-				if (low && !canceled) {
-					setPreviewUrl(low);
+				const url = response.data?.urls?.raw || response.data?.urls?.full || response.data?.urls?.regular;
+				if (!url) {
+					console.error("No valid image URL received.");
+					toast.error(chrome.i18n.getMessage("images_fetch_error"));
+					return;
 				}
+				const low = response.data?.urls?.small || response.data?.urls?.thumb;
+				if (low) setPreviewUrl(low);
 
 				const author = response.data?.user?.name || "Unknown";
 				const authorUrl = response.data?.user?.links?.html || "#";
 				const unsplashUrl = response.data?.links?.html || "#";
 
-				// Preload the full image before showing it to avoid an image flash
 				const img = new Image();
 				img.onload = () => {
 					if (canceled) return;
-					setImage(url, {
-						author,
-						authorUrl,
-						unsplashUrl
-					});
+					setImage(url, { author, authorUrl, unsplashUrl });
 				};
 				img.onerror = () => {
 					if (canceled) return;
 					console.error("Failed to preload image:", url);
+					toast.error(chrome.i18n.getMessage("images_fetch_error"));
 				};
 				img.src = url;
-			} catch (error) {
-				console.error("Error processing image:", error);
-			}
-		});
+			});
+		};
+		const onStorageChanged = (changes: { [key: string]: chrome.storage.StorageChange }, area: string) => {
+			if (area === "local" && changes.imageSelection) loadImage();
+		};
+		chrome.storage.onChanged.addListener(onStorageChanged);
+		loadImage();
 
 		return () => {
-			canceled = true;
+			cancelRequest?.();
+			chrome.storage.onChanged.removeListener(onStorageChanged);
 		};
 		// eslint-disable-next-line react-hooks/exhaustive-deps
 	}, []);
@@ -99,12 +95,14 @@ const BackgroundImage = ({ classNames, creditsPosition, children }: BackgroundIm
 			<div className="relative z-10 min-h-screen">{children}</div>
 			{credit && (
 				<div className={creditsPosition === "center" ? "absolute bottom-4 left-1/2 z-20 -translate-x-1/2" : "absolute bottom-4 left-4 z-20"}>
-					<p className="text-xs text-white">
-						{chrome.i18n.getMessage("photo_by", "Photo by")}{" "}
+					<p className="text-xs text-white space-x-1">
+						<a href={credit.unsplashUrl} target="_blank" rel="noreferrer" className="underline hover:text-blue-600">
+							{chrome.i18n.getMessage("photo_by", "Photo by")}
+						</a>
 						<a href={credit.authorUrl} target="_blank" rel="noreferrer" className="underline hover:text-blue-600">
 							{credit.author}
-						</a>{" "}
-						{chrome.i18n.getMessage("on", "on")}{" "}
+						</a>
+						<span>{chrome.i18n.getMessage("on", "on")}</span>
 						<a href={credit.unsplashUrl} target="_blank" rel="noreferrer" className="underline hover:text-blue-600">
 							Unsplash
 						</a>
