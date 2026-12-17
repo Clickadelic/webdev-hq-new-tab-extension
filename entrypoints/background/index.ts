@@ -1,89 +1,77 @@
+import { defaultImageSelection, imageRequestPath, isImageSelection } from "@/lib/image-collections";
+
+interface ImageResponse {
+	data: {
+		urls: { raw?: string; full?: string; regular?: string; small?: string; thumb?: string };
+		user?: { name?: string; links?: { html?: string } };
+		links?: { html?: string };
+	};
+}
+
 export default defineBackground(() => {
-	// 1. Central Install - startup & restart event
-	chrome.runtime.onInstalled.addListener(() => {
-		console.log(chrome.i18n.getMessage("console_log_on_installed", "WebDev HQ Chrome-Extension installed."));
+	const apiBase = `${import.meta.env.WXT_HOMEPAGE_URL}/api/${import.meta.env.WXT_API_VERSION ?? "v1"}/unsplash/image`;
+	const pending = new Map<string, Promise<ImageResponse>>();
 
-		// Load seasonal image data
-		fetchSeasonalImage().catch(console.error);
-	});
+	async function fetchImage(): Promise<ImageResponse> {
+		const stored = await chrome.storage.local.get(["imageSelection", "imageCache"]);
+		const imageSelection = stored.imageSelection ?? defaultImageSelection;
+		if (!isImageSelection(imageSelection)) throw new Error("Invalid saved image selection");
+		const imageCache = stored.imageCache as { key: string; response: ImageResponse } | undefined;
+		const today = new Date().toISOString().split("T")[0];
+		const path = imageRequestPath(imageSelection);
+		const key = `${today}:${path}`;
+		if (imageCache?.key === key) return imageCache.response;
 
-	// 2. Helper & Storage Logic
-	interface StorageData {
-		backgroundImageUrl?: string;
-		lastFetchedDate?: string;
-		seasonalImageResponse?: any;
-	}
+		const existing = pending.get(key);
+		if (existing) return existing;
 
-	function setToStorage(items: Record<string, any>): Promise<void> {
-		return new Promise((resolve, reject) => {
-			chrome.storage.local.set(items, () => {
-				const err = chrome.runtime.lastError;
-				if (err) reject(err);
-				else resolve();
-			});
-		});
-	}
-
-	function getFromStorage<T>(keys: string[]): Promise<T> {
-		return new Promise((resolve, reject) => {
-			chrome.storage.local.get(keys, items => {
-				const err = chrome.runtime.lastError;
-				if (err) reject(err);
-				else resolve(items as T);
-			});
-		});
-	}
-
-	async function fetchSeasonalImage(): Promise<any> {
-		const today = new globalThis.Date().toISOString().split("T")[0];
-		try {
-			const data = await getFromStorage<StorageData>(["seasonalImageResponse", "lastFetchedDate"]);
-			if (data.seasonalImageResponse && data.lastFetchedDate === today) {
-				return data.seasonalImageResponse;
-			} else {
-				const apiVersion = import.meta.env.WXT_API_VERSION ?? "v1";
-				const res = await fetch(`${import.meta.env.WXT_HOMEPAGE_URL}/api/${apiVersion}/unsplash/image/seasonal`);
-				if (!res.ok) {
-					throw new Error(`Image service returned ${res.status} ${res.statusText}`);
-				}
-				const json = await res.json();
-
-				if (!json?.data?.urls) {
-					throw new Error("Invalid API response structure");
-				}
-
-				const imageUrl = json.data.urls.full || json.data.urls.raw || json.data.urls.regular;
-				console.log("Fetched new seasonal image:", imageUrl);
-				await setToStorage({
-					seasonalImageResponse: json,
-					lastFetchedDate: today,
-					backgroundImageUrl: imageUrl
-				});
-
-				return json;
+		const request = (async () => {
+			const response = await fetch(`${apiBase}/${path}`);
+			if (!response.ok) throw new Error(`Image service returned ${response.status}`);
+			const json: ImageResponse = await response.json();
+			if (!json?.data?.urls || !(json.data.urls.full || json.data.urls.raw || json.data.urls.regular)) {
+				throw new Error("Invalid image service response");
 			}
-		} catch (e) {
-			console.error("Error fetching seasonal image:", e);
-			return { error: e instanceof Error ? e.message : "fetch_failed" };
+			await chrome.storage.local.set({ imageCache: { key, response: json } });
+			return json;
+		})();
+		pending.set(key, request);
+		try {
+			return await request;
+		} finally {
+			pending.delete(key);
 		}
 	}
 
-	// 3. Auto-update on tabs
-	chrome.tabs.onUpdated.addListener((tabId, changeInfo, tab) => {
+	chrome.runtime.onInstalled.addListener(() => {
+		fetchImage().catch(error => console.error("Error fetching background image:", error));
+	});
+
+	chrome.tabs.onUpdated.addListener((_tabId, changeInfo) => {
 		if (changeInfo.status === "complete") {
-			fetchSeasonalImage().catch(err => console.error("Auto-update failed:", err));
+			fetchImage().catch(error => console.error("Error updating background image:", error));
 		}
 	});
 
-	// 4. Central message listener
-	chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
-		console.log("Background received message:", message);
-
+	chrome.runtime.onMessage.addListener((message, _sender, sendResponse) => {
 		if (message.action === "getRandomImage") {
-			fetchSeasonalImage()
-				.then(response => sendResponse(response))
+			fetchImage()
+				.then(sendResponse)
 				.catch(error => {
-					console.error("Error in fetchSeasonalImage:", error);
+					console.error("Error fetching background image:", error);
+					sendResponse({ error: "fetch_failed" });
+				});
+			return true;
+		}
+		if (message.action === "getImageCollections") {
+			fetch(`${apiBase}/collections`)
+				.then(response => {
+					if (!response.ok) throw new Error(`Collection service returned ${response.status}`);
+					return response.json();
+				})
+				.then(sendResponse)
+				.catch(error => {
+					console.error("Error fetching image collections:", error);
 					sendResponse({ error: "fetch_failed" });
 				});
 			return true;

@@ -25,7 +25,7 @@ import { GoGear } from "react-icons/go";
 import { ThemeProvider } from "@/components/ThemeProvider";
 import { Toaster } from "@/components/ui/sonner";
 import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
+import { ImageCollectionSettings } from "@/components/ImageCollectionSettings";
 
 const App = () => {
 	return (
@@ -47,7 +47,7 @@ const App = () => {
 							</div>
 						</Button>
 					</SheetTrigger>
-					<SheetContent>
+					<SheetContent className="overflow-y-auto">
 						<SheetHeader>
 							<SheetTitle className="text-2xl">{chrome.i18n.getMessage("settings_title")}</SheetTitle>
 							<SheetDescription>{chrome.i18n.getMessage("settings_description")}</SheetDescription>
@@ -71,13 +71,7 @@ const App = () => {
 								<p className="mt-2 text-muted-foreground">{chrome.i18n.getMessage("delete_all_apps_settings_text", "Delete all apps.")}</p>
 							</div>
 						</div>
-						<div className="m-4 flex flex-col gap-4 items-start justify-between">
-							<h2 className="text-xl">{chrome.i18n.getMessage("images_title", "Image collections")}</h2>
-							<div className="flex justify-between gap-4">
-								<Input type="text" />
-								<p className="mt-2 text-muted-foreground">{chrome.i18n.getMessage("images_description", "Toggle between light and dark mode.")}</p>
-							</div>
-						</div>
+						<ImageCollectionSettings />
 						<div className="m-4 flex flex-col gap-4 items-start justify-between">
 							<h2 className="text-xl">{chrome.i18n.getMessage("appearance_title", "Appearance")}</h2>
 							<div className="flex justify-between gap-4">

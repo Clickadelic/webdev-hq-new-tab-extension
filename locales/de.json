@@ -190,5 +190,27 @@
 	"appearance_title": {
 		"message": "Farbmodus",
 		"description": "Erscheinungsbild Farbe Modus Einstellungstext."
-	}
+	},
+	"images_title": {
+		"message": "Bildersammlung",
+		"description": "Erscheinungsbild Bildersammlung Einstellungstext."
+	},
+	"images_description": {
+		"message": "Wähle eine Bildersammlung aus.",
+		"description": "Erscheinungsbild Bildersammlung Beschreibung."
+	},
+	"images_season_current": { "message": "Aktuelle Jahreszeit", "description": "Aktuelle Jahreszeit automatisch auswählen." },
+	"images_season_spring": { "message": "Frühling", "description": "Frühlingsbilder." },
+	"images_season_summer": { "message": "Sommer", "description": "Sommerbilder." },
+	"images_season_autumn": { "message": "Herbst", "description": "Herbstbilder." },
+	"images_season_winter": { "message": "Winter", "description": "Winterbilder." },
+	"images_custom": { "message": "Eigene Sammlungen", "description": "Eigene Unsplash-Sammlungen." },
+	"images_custom_label": { "message": "Unsplash-Sammlungs-IDs", "description": "Eigene Sammlungs-IDs." },
+	"images_custom_help": { "message": "Gib bis zu 20 Sammlungs-IDs ein, durch Kommas getrennt.", "description": "Hilfe für eigene Sammlungs-IDs." },
+	"images_custom_invalid": { "message": "Gib 1 bis 20 gültige Sammlungs-IDs mit Buchstaben, Zahlen, Bindestrichen oder Unterstrichen ein.", "description": "Fehler bei ungültigen Sammlungs-IDs." },
+	"images_save": { "message": "Sammlungen speichern", "description": "Eigene Sammlungen speichern." },
+	"images_storage_error": { "message": "Die Bildeinstellungen konnten nicht geladen oder gespeichert werden. Bitte versuche es erneut.", "description": "Fehler beim Speichern der Bildeinstellungen." },
+	"images_collections_error": { "message": "Weitere Sammlungen konnten nicht geladen werden.", "description": "Fehler beim Laden der Sammlungen." },
+	"images_fetch_error": { "message": "Das Hintergrundbild konnte nicht geladen werden.", "description": "Fehler beim Laden des Hintergrundbildes." },
+	"images_retry": { "message": "Erneut versuchen", "description": "Sammlungen erneut laden." }
 }
