@@ -22,7 +22,7 @@ export default function DateDisplay({ className }: DateDisplayProps) {
 	return (
 		<button
 			type="button"
-			className={cn("mt-2 inline-flex items-center gap-2 text-right text-lg font-light text-white text-shadow-lg hover:cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white sm:text-2xl lg:text-3xl", className)}
+			className={cn("mt-2 inline-flex items-center gap-2 text-right text-lg font-light text-white text-shadow-lg hover:cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white sm:text-2xl lg:text-3xl hover:text-neutral-400 dark:hover:text-neutral-600", className)}
 			onClick={() => void saveFormat(nextDateFormat(format))}
 			disabled={!ready || saving}
 			title={label}

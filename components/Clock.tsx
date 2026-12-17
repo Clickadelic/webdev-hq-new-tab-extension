@@ -27,7 +27,7 @@ const Clock: React.FC<ClockProps> = ({ classNames, digitStyle }: ClockProps) => 
 	return (
 		<button
 			type="button"
-			className={cn("flex items-center hover:cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white", classNames)}
+			className={cn("flex items-center hover:cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white hover:text-neutral-400 dark:hover:text-neutral-600", classNames)}
 			onClick={() => void saveFormat(nextClockFormat(format, navigator.language))}
 			disabled={!ready || saving}
 			title={label}
