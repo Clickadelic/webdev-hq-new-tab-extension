@@ -203,8 +203,8 @@
 		"message": "Loading...",
 		"description": "Loading text."
 	},
-	"appearance_color_mode_settings_text": {
-		"message": "Choose color mode (light/dark/system).",
+	"appearance_title": {
+		"message": "Color mode",
 		"description": "Appearance color mode setting text."
 	}
 }

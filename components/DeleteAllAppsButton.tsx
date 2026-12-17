@@ -3,7 +3,7 @@ import { useAppStore } from "@/stores/use-app-store"; // Pfad ggf. anpassen
 import { BsTrash } from "react-icons/bs";
 import { toast } from "sonner";
 export const DeleteAllAppsButton = () => {
-	const apps = useAppStore(state => state.apps);
+	// const apps = useAppStore(state => state.apps);
 
 	const deleteAllApps = () => {
 		if (window.confirm("Are you sure you want to delete all apps?")) {
@@ -14,7 +14,8 @@ export const DeleteAllAppsButton = () => {
 
 	return (
 		<Button
-			className="border border-neutral-200 dark:border-neutral-700 bg-white shadow-none text-neutral-800 dark:text-neutral-300 hover:border-rose-400 hover:bg-white hover:cursor-pointer"
+			className="border border-neutral-200 dark:border-neutral-700 bg-white shadow-none text-neutral-800 dark:text-neutral-300 hover:border-rose-500 hover:text-rose-500 dark:hover:border-rose-500 dark:hover:text-rose-500 hover:cursor-pointer"
+			variant="ghost"
 			onClick={deleteAllApps}
 			title={chrome.i18n.getMessage("delete_all_apps", "Delete all apps")}
 		>

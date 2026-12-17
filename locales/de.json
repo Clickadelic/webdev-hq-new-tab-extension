@@ -187,8 +187,8 @@
 		"message": "Allgemein",
 		"description": "Allgemeine Einstellungen Tab Titel."
 	},
-	"appearance_color_mode_settings_text": {
-		"message": "Wähle den Farbmodus (hell/dunkel/system).",
+	"appearance_title": {
+		"message": "Farbmodus",
 		"description": "Erscheinungsbild Farbe Modus Einstellungstext."
 	}
 }
