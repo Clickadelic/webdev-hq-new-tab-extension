@@ -212,5 +212,9 @@
 	"images_storage_error": { "message": "Die Bildeinstellungen konnten nicht geladen oder gespeichert werden. Bitte versuche es erneut.", "description": "Fehler beim Speichern der Bildeinstellungen." },
 	"images_collections_error": { "message": "Weitere Sammlungen konnten nicht geladen werden.", "description": "Fehler beim Laden der Sammlungen." },
 	"images_fetch_error": { "message": "Das Hintergrundbild konnte nicht geladen werden.", "description": "Fehler beim Laden des Hintergrundbildes." },
-	"images_retry": { "message": "Erneut versuchen", "description": "Sammlungen erneut laden." }
+	"images_retry": { "message": "Erneut versuchen", "description": "Sammlungen erneut laden." },
+	"date_format_toggle": { "message": "Datumsformat ändern", "description": "Schaltfläche zum Wechseln des Datumsformats." },
+	"date_format_storage_error": { "message": "Das Datumsformat konnte nicht geladen oder gespeichert werden.", "description": "Fehler beim Speichern des Datumsformats." },
+	"clock_format_toggle": { "message": "Zwischen 12- und 24-Stunden-Format wechseln", "description": "Schaltfläche zum Wechseln des Uhrzeitformats." },
+	"clock_format_storage_error": { "message": "Das Uhrzeitformat konnte nicht geladen oder gespeichert werden.", "description": "Fehler beim Speichern des Uhrzeitformats." }
 }

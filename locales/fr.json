@@ -1,0 +1,282 @@
+{
+	"console_log_on_installed": {
+		"message": "Extension Chrome WebDev HQ installée ! Merci ! Pour plus d'informations, visitez : https://webdev-hq.com",
+		"description": "Console message after extension installation."
+	},
+	"good_morning": {
+		"message": "Bonjour",
+		"description": "Salutation in the morning."
+	},
+	"good_afternoon": {
+		"message": "Bon après-midi",
+		"description": "Salutation during the day."
+	},
+	"good_evening": {
+		"message": "Bonsoir",
+		"description": "Salutation in the evening."
+	},
+	"o_clock": {
+		"message": "h",
+		"description": "Clock Tab."
+	},
+	"apps": {
+		"message": "Applications",
+		"description": "Apps Tab."
+	},
+	"app_title": {
+		"message": "Titre",
+		"description": "App input label title."
+	},
+	"app_title_placeholder": {
+		"message": "Mon application",
+		"description": "App input placeholder title."
+	},
+	"app_url": {
+		"message": "URL",
+		"description": "App input label URL."
+	},
+	"app_url_placeholder": {
+		"message": "https://...",
+		"description": "App input placeholder URL."
+	},
+	"min_1_character": {
+		"message": "Au moins un caractère est requis.",
+		"description": "Warning one character is mandatory."
+	},
+	"valid_url_required": {
+		"message": "Une URL valide est requise.",
+		"description": "Warning a valid URL is required."
+	},
+	"add_app": {
+		"message": "Ajouter une application",
+		"description": "Add App Button."
+	},
+	"edit_app": {
+		"message": "Modifier l'application",
+		"description": "Edit App Button."
+	},
+	"app_added": {
+		"message": "Application ajoutée.",
+		"description": "App add message."
+	},
+	"app_edited": {
+		"message": "Application modifiée.",
+		"description": "App edit message."
+	},
+	"app_deleted": {
+		"message": "Applications supprimées avec succès.",
+		"description": "App successfully deleted."
+	},
+	"load_google_apps": {
+		"message": "Charger les applications Google",
+		"description": "Load Google Apps Button."
+	},
+	"reset_apps_to_default_settings": {
+		"message": "Réinitialiser les applications aux paramètres par défaut",
+		"description": "Reset apps button."
+	},
+	"add_app_title": {
+		"message": "Ajouter une application",
+		"description": "Add App title."
+	},
+	"add_app_description": {
+		"message": "Ajoutez une nouvelle application pour améliorer votre onglet.",
+		"description": "Add App description."
+	},
+	"edit_app_title": {
+		"message": "Modifier l'application",
+		"description": "Edit App title."
+	},
+	"edit_app_description": {
+		"message": "Modifiez l'application actuelle.",
+		"description": "Edit App description."
+	},
+	"import_apps": {
+		"message": "Importer des applications",
+		"description": "Import Apps button text."
+	},
+	"export_apps": {
+		"message": "Exporter des applications",
+		"description": "Export Apps button text."
+	},
+	"settings": {
+		"message": "Paramètres",
+		"description": "Settings Tab."
+	},
+	"search_placeholder": {
+		"message": "Rechercher",
+		"description": "Search placeholder text."
+	},
+	"goodMorning": {
+		"message": "Bonjour",
+		"description": "Salutation of the user in the morning."
+	},
+	"edit": {
+		"message": "Modifier",
+		"description": "Edit button."
+	},
+	"delete": {
+		"message": "Supprimer",
+		"description": "Delete button."
+	},
+	"photo_by": {
+		"message": "Photo de",
+		"description": "Photo attribution label."
+	},
+	"on": {
+		"message": "sur",
+		"description": "Preposition 'on'."
+	},
+	"settings_title": {
+		"message": "Paramètres",
+		"description": "Settings title."
+	},
+	"settings_description": {
+		"message": "Vous pouvez configurer ici les paramètres de votre onglet.",
+		"description": "Tab settings description."
+	},
+	"load_google_apps_settings_text": {
+		"message": "Charger les applications Google par défaut dans l'ensemble.",
+		"description": "Reset button description."
+	},
+	"google_apps_loaded": {
+		"message": "Applications Google chargées.",
+		"description": "Google Apps loaded."
+	},
+	"delete_all_apps_settings_text": {
+		"message": "Supprimer toutes les applications de l'ensemble.",
+		"description": "Lösche alle Apps im Set-Text."
+	},
+	"import_apps_settings_text": {
+		"message": "Importer des applications au format fichier .json.",
+		"description": "Import explanation."
+	},
+	"apps_imported": {
+		"message": "Applications importées avec succès.",
+		"description": "Apps import-message."
+	},
+	"export_apps_settings_text": {
+		"message": "Exporter les applications au format fichier .json.",
+		"description": "Export explanation."
+	},
+	"apps_exported": {
+		"message": "Applications exportées avec succès.",
+		"description": "Apps export-message."
+	},
+	"delete_all_apps": {
+		"message": "Supprimer toutes les applications.",
+		"description": "Delete all apps text."
+	},
+	"all_apps_deleted": {
+		"message": "Toutes les applications ont été supprimées.",
+		"description": "Delete all apps in the set text."
+	},
+	"toggle_fullscreen": {
+		"message": "Plein écran",
+		"description": "Fullscreen text."
+	},
+	"light_mode": {
+		"message": "Mode clair",
+		"description": "Light mode text."
+	},
+	"dark_mode": {
+		"message": "Mode sombre",
+		"description": "Dark mode text."
+	},
+	"system_mode": {
+		"message": "Mode système",
+		"description": "System mode text."
+	},
+	"general": {
+		"message": "Général",
+		"description": "General settings tab title."
+	},
+	"general_default_tab_settings_text": {
+		"message": "Sélectionnez votre mini-onglet par défaut.",
+		"description": "Select your default mini-tab text."
+	},
+	"default_tab_changed": {
+		"message": "L'onglet par défaut a été modifié.",
+		"description": "Message, when the default tab has been changed."
+	},
+	"loading": {
+		"message": "Chargement...",
+		"description": "Loading text."
+	},
+	"appearance_title": {
+		"message": "Mode de couleur",
+		"description": "Appearance color mode setting text."
+	},
+	"images_title": {
+		"message": "Collections d'images",
+		"description": "Appearance image collection setting text."
+	},
+	"images_description": {
+		"message": "Sélectionnez une collection d'images.",
+		"description": "Appearance image collection description."
+	},
+	"images_season_current": {
+		"message": "Saison actuelle",
+		"description": "Automatically select the current season."
+	},
+	"images_season_spring": {
+		"message": "Printemps",
+		"description": "Spring image collection."
+	},
+	"images_season_summer": {
+		"message": "Été",
+		"description": "Summer image collection."
+	},
+	"images_season_autumn": {
+		"message": "Automne",
+		"description": "Fall image collection."
+	},
+	"images_season_winter": {
+		"message": "Hiver",
+		"description": "Winter image collection."
+	},
+	"images_custom": {
+		"message": "Collections personnalisées",
+		"description": "Custom Unsplash collections."
+	},
+	"images_custom_label": {
+		"message": "ID de collections Unsplash",
+		"description": "Custom collection IDs label."
+	},
+	"images_custom_help": {
+		"message": "Saisissez jusqu'à 20 ID de collection, séparés par des virgules.",
+		"description": "Custom collection IDs help."
+	},
+	"images_custom_invalid": {
+		"message": "Saisissez entre 1 et 20 ID de collection valides à l'aide de lettres, chiffres, tirets ou traits de soulignement.",
+		"description": "Custom collection validation error."
+	},
+	"images_save": {
+		"message": "Enregistrer les collections",
+		"description": "Save custom collections."
+	},
+	"images_storage_error": {
+		"message": "Impossible de charger ou d'enregistrer les paramètres d'image. Veuillez réessayer.",
+		"description": "Image settings storage error."
+	},
+	"images_collections_error": {
+		"message": "Impossible de charger les collections supplémentaires.",
+		"description": "Collection list error."
+	},
+	"images_fetch_error": {
+		"message": "Impossible de charger l'image d'arrière-plan.",
+		"description": "Image fetch error."
+	},
+	"images_retry": {
+		"message": "Réessayer",
+		"description": "Retry loading collections."
+	},
+	"clock_format_toggle": {
+		"message": "Basculer entre les formats 12 et 24 heures",
+		"description": "Button to change the clock format."
+	},
+	"clock_format_storage_error": {
+		"message": "Impossible de charger ou d'enregistrer le format de l'heure.",
+		"description": "Clock format storage error."
+	}
+}
