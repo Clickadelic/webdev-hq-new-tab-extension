@@ -25,6 +25,10 @@ Use the shuffle button to load another background, or pin the current image to k
 
 You can register your own image collection on https://unsplash.com and add the collection id to your tab.
 
+Todo so, open the settings on the bottom right corner and select "custom image collection (last option in the dropdown)".
+
+Then add the collection id to the field. You can add up to 20 collections to the tab-backgrounds.
+
 https://unsplash.com/de/kollektionen/oO4s2Tf-Avs/chrome-extension---herbst
 
 Example unsplash url with collection id, where <strong>oO4s2Tf-Avs</strong> is the collection id.
