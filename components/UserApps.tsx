@@ -15,7 +15,8 @@ import { Input } from "@/components/ui/input";
 
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle, DialogTrigger } from "@/components/ui/dialog";
 
-import { useAppStore, AppType } from "@/stores/use-app-store";
+import { useAppStore } from "@/stores/use-app-store";
+import type { AppType } from "@/stores/use-app-store";
 import { AppSchema } from "@/schemas";
 
 import { Plus } from "lucide-react";

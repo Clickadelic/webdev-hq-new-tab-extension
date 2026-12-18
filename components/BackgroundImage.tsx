@@ -37,7 +37,7 @@ const BackgroundImage = ({ classNames, creditsPosition, children }: BackgroundIm
 					return;
 				}
 				const low = response.data?.urls?.small || response.data?.urls?.thumb;
-				if (low) setPreviewUrl(low);
+				setPreviewUrl(low || null);
 
 				const author = response.data?.user?.name || "Unknown";
 				const authorUrl = response.data?.user?.links?.html || "#";
@@ -57,7 +57,7 @@ const BackgroundImage = ({ classNames, creditsPosition, children }: BackgroundIm
 			});
 		};
 		const onStorageChanged = (changes: { [key: string]: chrome.storage.StorageChange }, area: string) => {
-			if (area === "local" && changes.imageSelection) loadImage();
+			if (area === "local" && (changes.imageSelection || changes.imageCache || changes.pinnedImage)) loadImage();
 		};
 		chrome.storage.onChanged.addListener(onStorageChanged);
 		loadImage();

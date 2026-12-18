@@ -42,14 +42,6 @@ export function isDOM(Obj: any): Obj is Element {
 	return Obj instanceof Element;
 }
 
-export function formatIsoDate(isoString: string | Date) {
-	const date = new Date(isoString);
-	return date.toLocaleDateString(chrome.i18n.getUILanguage(), {
-		day: "2-digit",
-		month: "short",
-		year: "numeric"
-	});
-}
 /**
  * Login & Auth Utilities
  *
@@ -75,6 +67,9 @@ export const decodeJwt = (token: string): JwtPayload | null => {
 			return null;
 		}
 		const base64 = token.split(".")[1];
+		if (!base64) {
+			return null;
+		}
 		const json = atob(base64.replace(/-/g, "+").replace(/_/g, "/"));
 		return JSON.parse(json);
 	} catch {

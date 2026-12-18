@@ -223,10 +223,19 @@
 	"images_custom": { "message": "Custom collections", "description": "Custom Unsplash collections." },
 	"images_custom_label": { "message": "Unsplash collection IDs", "description": "Custom collection IDs label." },
 	"images_custom_help": { "message": "Enter up to 20 collection IDs, separated by commas.", "description": "Custom collection IDs help." },
+	"images_custom_link_more_information": { "message": "More information", "description": "Link to more information about Unsplash collections." },
 	"images_custom_invalid": { "message": "Enter 1 to 20 valid collection IDs using letters, numbers, hyphens or underscores.", "description": "Custom collection validation error." },
 	"images_save": { "message": "Save collections", "description": "Save custom collections." },
 	"images_storage_error": { "message": "Image settings could not be loaded or saved. Please try again.", "description": "Image settings storage error." },
 	"images_collections_error": { "message": "Additional collections could not be loaded.", "description": "Collection list error." },
 	"images_fetch_error": { "message": "The background image could not be loaded.", "description": "Image fetch error." },
-	"images_retry": { "message": "Try again", "description": "Retry loading collections." }
+	"images_shuffle": { "message": "Shuffle background image", "description": "Shuffle background image button." },
+	"images_pin": { "message": "Pin background image", "description": "Keep the current background image." },
+	"images_unpin": { "message": "Unpin background image", "description": "Resume changing background images." },
+	"images_shuffle_error": { "message": "Could not load a different background image. Please try again.", "description": "Image shuffle error." },
+	"images_retry": { "message": "Try again", "description": "Retry loading collections." },
+	"date_format_toggle": { "message": "Change date format", "description": "Button to cycle through date formats." },
+	"date_format_storage_error": { "message": "The date format could not be loaded or saved.", "description": "Date format storage error." },
+	"clock_format_toggle": { "message": "Switch between 12-hour and 24-hour time", "description": "Button to change the clock format." },
+	"clock_format_storage_error": { "message": "The clock format could not be loaded or saved.", "description": "Clock format storage error." }
 }

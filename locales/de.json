@@ -172,15 +172,15 @@
 		"description": "Lösche alle Apps im Set-Text."
 	},
 	"light_mode": {
-		"message": "Light mode",
+		"message": "Heller Modus",
 		"description": "Light mode text."
 	},
 	"dark_mode": {
-		"message": "Dark mode",
+		"message": "Dunkler Modus",
 		"description": "Dark mode text."
 	},
 	"system_mode": {
-		"message": "System mode",
+		"message": "Systemmodus",
 		"description": "System mode text."
 	},
 	"general": {
@@ -207,10 +207,19 @@
 	"images_custom": { "message": "Eigene Sammlungen", "description": "Eigene Unsplash-Sammlungen." },
 	"images_custom_label": { "message": "Unsplash-Sammlungs-IDs", "description": "Eigene Sammlungs-IDs." },
 	"images_custom_help": { "message": "Gib bis zu 20 Sammlungs-IDs ein, durch Kommas getrennt.", "description": "Hilfe für eigene Sammlungs-IDs." },
+	"images_custom_link_more_information": { "message": "Weitere Informationen", "description": "Link zu weiteren Informationen über Unsplash-Sammlungen." },
 	"images_custom_invalid": { "message": "Gib 1 bis 20 gültige Sammlungs-IDs mit Buchstaben, Zahlen, Bindestrichen oder Unterstrichen ein.", "description": "Fehler bei ungültigen Sammlungs-IDs." },
 	"images_save": { "message": "Sammlungen speichern", "description": "Eigene Sammlungen speichern." },
 	"images_storage_error": { "message": "Die Bildeinstellungen konnten nicht geladen oder gespeichert werden. Bitte versuche es erneut.", "description": "Fehler beim Speichern der Bildeinstellungen." },
 	"images_collections_error": { "message": "Weitere Sammlungen konnten nicht geladen werden.", "description": "Fehler beim Laden der Sammlungen." },
 	"images_fetch_error": { "message": "Das Hintergrundbild konnte nicht geladen werden.", "description": "Fehler beim Laden des Hintergrundbildes." },
-	"images_retry": { "message": "Erneut versuchen", "description": "Sammlungen erneut laden." }
+	"images_shuffle": { "message": "Hintergrundbild wechseln", "description": "Neues Hintergrundbild laden." },
+	"images_pin": { "message": "Hintergrundbild anheften", "description": "Aktuelles Hintergrundbild beibehalten." },
+	"images_unpin": { "message": "Hintergrundbild lösen", "description": "Hintergrundbilder wieder wechseln." },
+	"images_shuffle_error": { "message": "Ein anderes Hintergrundbild konnte nicht geladen werden. Bitte versuche es erneut.", "description": "Fehler beim Wechseln des Hintergrundbildes." },
+	"images_retry": { "message": "Erneut versuchen", "description": "Sammlungen erneut laden." },
+	"date_format_toggle": { "message": "Datumsformat ändern", "description": "Schaltfläche zum Wechseln des Datumsformats." },
+	"date_format_storage_error": { "message": "Das Datumsformat konnte nicht geladen oder gespeichert werden.", "description": "Fehler beim Speichern des Datumsformats." },
+	"clock_format_toggle": { "message": "Zwischen 12- und 24-Stunden-Format wechseln", "description": "Schaltfläche zum Wechseln des Uhrzeitformats." },
+	"clock_format_storage_error": { "message": "Das Uhrzeitformat konnte nicht geladen oder gespeichert werden.", "description": "Fehler beim Speichern des Uhrzeitformats." }
 }

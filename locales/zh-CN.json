@@ -1,0 +1,290 @@
+{
+	"console_log_on_installed": {
+		"message": "WebDev HQ Chrome 扩展程序已安装！感谢使用！如需了解更多信息，请访问：https://webdev-hq.com",
+		"description": "Console message after extension installation."
+	},
+	"good_morning": {
+		"message": "早上好",
+		"description": "Salutation in the morning."
+	},
+	"good_afternoon": {
+		"message": "下午好",
+		"description": "Salutation during the day."
+	},
+	"good_evening": {
+		"message": "晚上好",
+		"description": "Salutation in the evening."
+	},
+	"o_clock": {
+		"message": "点",
+		"description": "Clock Tab."
+	},
+	"apps": {
+		"message": "应用",
+		"description": "Apps Tab."
+	},
+	"app_title": {
+		"message": "标题",
+		"description": "App input label title."
+	},
+	"app_title_placeholder": {
+		"message": "我的应用",
+		"description": "App input placeholder title."
+	},
+	"app_url": {
+		"message": "网址",
+		"description": "App input label URL."
+	},
+	"app_url_placeholder": {
+		"message": "https://...",
+		"description": "App input placeholder URL."
+	},
+	"min_1_character": {
+		"message": "至少需要输入一个字符。",
+		"description": "Warning one character is mandatory."
+	},
+	"valid_url_required": {
+		"message": "请输入有效的网址。",
+		"description": "Warning a valid URL is required."
+	},
+	"add_app": {
+		"message": "添加应用",
+		"description": "Add App Button."
+	},
+	"edit_app": {
+		"message": "编辑应用",
+		"description": "Edit App Button."
+	},
+	"app_added": {
+		"message": "已添加应用。",
+		"description": "App add message."
+	},
+	"app_edited": {
+		"message": "已编辑应用。",
+		"description": "App edit message."
+	},
+	"app_deleted": {
+		"message": "已成功删除应用。",
+		"description": "App successfully deleted."
+	},
+	"load_google_apps": {
+		"message": "加载 Google 应用",
+		"description": "Load Google Apps Button."
+	},
+	"reset_apps_to_default_settings": {
+		"message": "将应用恢复为默认设置",
+		"description": "Reset apps button."
+	},
+	"add_app_title": {
+		"message": "添加应用",
+		"description": "Add App title."
+	},
+	"add_app_description": {
+		"message": "添加新应用以优化你的标签页。",
+		"description": "Add App description."
+	},
+	"edit_app_title": {
+		"message": "编辑应用",
+		"description": "Edit App title."
+	},
+	"edit_app_description": {
+		"message": "编辑当前应用。",
+		"description": "Edit App description."
+	},
+	"import_apps": {
+		"message": "导入应用",
+		"description": "Import Apps button text."
+	},
+	"export_apps": {
+		"message": "导出应用",
+		"description": "Export Apps button text."
+	},
+	"settings": {
+		"message": "设置",
+		"description": "Settings Tab."
+	},
+	"search_placeholder": {
+		"message": "搜索",
+		"description": "Search placeholder text."
+	},
+	"goodMorning": {
+		"message": "早上好",
+		"description": "Salutation of the user in the morning."
+	},
+	"edit": {
+		"message": "编辑",
+		"description": "Edit button."
+	},
+	"delete": {
+		"message": "删除",
+		"description": "Delete button."
+	},
+	"photo_by": {
+		"message": "摄影：",
+		"description": "Photo attribution label."
+	},
+	"on": {
+		"message": "发布于",
+		"description": "Preposition 'on'."
+	},
+	"settings_title": {
+		"message": "设置",
+		"description": "Settings title."
+	},
+	"settings_description": {
+		"message": "你可以在这里配置标签页设置。",
+		"description": "Tab settings description."
+	},
+	"load_google_apps_settings_text": {
+		"message": "将默认 Google 应用加载到列表中。",
+		"description": "Reset button description."
+	},
+	"google_apps_loaded": {
+		"message": "已加载 Google 应用。",
+		"description": "Google Apps loaded."
+	},
+	"delete_all_apps_settings_text": {
+		"message": "删除列表中的所有应用。",
+		"description": "Lösche alle Apps im Set-Text."
+	},
+	"import_apps_settings_text": {
+		"message": "导入 .json 文件格式的应用。",
+		"description": "Import explanation."
+	},
+	"apps_imported": {
+		"message": "已成功导入应用。",
+		"description": "Apps import-message."
+	},
+	"export_apps_settings_text": {
+		"message": "将应用导出为 .json 文件。",
+		"description": "Export explanation."
+	},
+	"apps_exported": {
+		"message": "已成功导出应用。",
+		"description": "Apps export-message."
+	},
+	"delete_all_apps": {
+		"message": "删除所有应用。",
+		"description": "Delete all apps text."
+	},
+	"all_apps_deleted": {
+		"message": "已删除所有应用。",
+		"description": "Delete all apps in the set text."
+	},
+	"toggle_fullscreen": {
+		"message": "全屏",
+		"description": "Fullscreen text."
+	},
+	"light_mode": {
+		"message": "浅色模式",
+		"description": "Light mode text."
+	},
+	"dark_mode": {
+		"message": "深色模式",
+		"description": "Dark mode text."
+	},
+	"system_mode": {
+		"message": "跟随系统",
+		"description": "System mode text."
+	},
+	"general": {
+		"message": "常规",
+		"description": "General settings tab title."
+	},
+	"general_default_tab_settings_text": {
+		"message": "选择你的默认迷你标签页。",
+		"description": "Select your default mini-tab text."
+	},
+	"default_tab_changed": {
+		"message": "已更改默认标签页。",
+		"description": "Message, when the default tab has been changed."
+	},
+	"loading": {
+		"message": "加载中...",
+		"description": "Loading text."
+	},
+	"appearance_title": {
+		"message": "颜色模式",
+		"description": "Appearance color mode setting text."
+	},
+	"images_title": {
+		"message": "图集",
+		"description": "Appearance image collection setting text."
+	},
+	"images_description": {
+		"message": "选择一个图集。",
+		"description": "Appearance image collection description."
+	},
+	"images_season_current": {
+		"message": "当前季节",
+		"description": "Automatically select the current season."
+	},
+	"images_season_spring": {
+		"message": "春季",
+		"description": "Spring image collection."
+	},
+	"images_season_summer": {
+		"message": "夏季",
+		"description": "Summer image collection."
+	},
+	"images_season_autumn": {
+		"message": "秋季",
+		"description": "Fall image collection."
+	},
+	"images_season_winter": {
+		"message": "冬季",
+		"description": "Winter image collection."
+	},
+	"images_custom": {
+		"message": "自定义图集",
+		"description": "Custom Unsplash collections."
+	},
+	"images_custom_label": {
+		"message": "Unsplash 图集 ID",
+		"description": "Custom collection IDs label."
+	},
+	"images_custom_help": {
+		"message": "输入最多 20 个图集 ID，用逗号分隔。",
+		"description": "Custom collection IDs help."
+	},
+	"images_custom_link_more_information": {
+		"message": "更多信息",
+		"description": "Link to more information about Unsplash collections."
+	},
+	"images_custom_invalid": {
+		"message": "请输入 1 到 20 个有效的图集 ID，可使用字母、数字、连字符或下划线。",
+		"description": "Custom collection validation error."
+	},
+	"images_save": {
+		"message": "保存图集",
+		"description": "Save custom collections."
+	},
+	"images_storage_error": {
+		"message": "无法加载或保存图片设置，请重试。",
+		"description": "Image settings storage error."
+	},
+	"images_collections_error": {
+		"message": "无法加载其他图集。",
+		"description": "Collection list error."
+	},
+	"images_fetch_error": {
+		"message": "无法加载背景图片。",
+		"description": "Image fetch error."
+	},
+	"images_retry": {
+		"message": "重试",
+		"description": "Retry loading collections."
+	},
+	"images_shuffle": { "message": "更换背景图片", "description": "Shuffle background image button." },
+	"images_pin": { "message": "固定背景图片", "description": "Keep the current background image." },
+	"images_unpin": { "message": "取消固定背景图片", "description": "Resume changing background images." },
+	"images_shuffle_error": { "message": "无法加载其他背景图片，请重试。", "description": "Image shuffle error." },
+	"clock_format_toggle": {
+		"message": "切换 12 小时制和 24 小时制",
+		"description": "Button to change the clock format."
+	},
+	"clock_format_storage_error": {
+		"message": "无法加载或保存时钟格式。",
+		"description": "Clock format storage error."
+	}
+}

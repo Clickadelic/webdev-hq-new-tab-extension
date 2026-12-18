@@ -13,7 +13,7 @@ export const LoadGoogleAppsButton: React.FC = () => {
 		<Button
 			onClick={() => resetGoogleApps()}
 			variant="ghost"
-			className="border border-neutral-200 dark:border-neutral-700 bg-white shadow-none text-neutral-900 dark:text-neutral-300 hover:text-primary hover:border-primary dark:hover:border-primary dark:hover:text-primary hover:cursor-pointer "
+			className="border border-neutral-400 dark:border-neutral-600 bg-white shadow-none text-neutral-900 dark:text-neutral-300 hover:text-primary hover:border-primary dark:hover:border-primary dark:hover:text-primary hover:cursor-pointer "
 			title={chrome.i18n.getMessage("load_google_apps", "Load Google Apps")}
 		>
 			<FaGoogle className="size-4" />

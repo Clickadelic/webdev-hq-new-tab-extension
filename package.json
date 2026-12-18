@@ -2,7 +2,7 @@
 	"name": "WebDev HQ - NewTab",
 	"description": "A new tab extension for you to improve your search experience and surf starting point.",
 	"private": true,
-	"version": "0.0.21",
+	"version": "0.0.25",
 	"type": "module",
 	"scripts": {
 		"debug": "wxt prepare --debug",
@@ -64,12 +64,13 @@
 	},
 	"devDependencies": {
 		"@types/chrome": "^0.1.40",
+		"@types/node": "^26.6.12",
 		"@types/react": "^19.2.14",
 		"@types/react-dom": "^19.2.3",
 		"@wxt-dev/module-react": "^1.2.2",
 		"typescript": "^6.0.3",
 		"vite": "^8.0.0",
-		"wxt": "^0.20.25"
+		"wxt": "^0.21.5"
 	},
 	"overrides": {
 		"uuid": "^14.0.0"

@@ -1,44 +1,41 @@
-import { useEffect, useState } from "react"
-import { cn } from "@/lib/utils"
+import { useEffect, useState } from "react";
+import { useStoredFormat } from "@/hooks/use-stored-format";
+import { formatClock, isClockFormat, nextClockFormat } from "@/lib/clock-format";
+import { cn } from "@/lib/utils";
 
 interface ClockProps {
-	classNames?: string
-	digitStyle?: string
+	classNames?: string;
+	digitStyle?: string;
 }
-
-/**
- * A user-visible clock that updates every minute.
- *
- * @param classNames Classes to apply to the outermost element.
- * @param digitStyle Classes to apply to each digit's span element.
- */
 
 const Clock: React.FC<ClockProps> = ({ classNames, digitStyle }: ClockProps) => {
-	const [time, setTime] = useState<string>("")
+	const [now, setNow] = useState(() => new Date());
+	const { format, ready, saving, saveFormat } = useStoredFormat(
+		"clockFormat",
+		"default",
+		isClockFormat,
+		chrome.i18n.getMessage("clock_format_storage_error")
+	);
+	const label = chrome.i18n.getMessage("clock_format_toggle");
+	const time = formatClock(now, navigator.language, format);
 
-	const oClockLabel = chrome.i18n.getMessage("o_clock", "o' clock")
 	useEffect(() => {
-		const updateClock = () => {
-			const now = new Date()
-			const formatter = new Intl.DateTimeFormat(navigator.language, {
-				hour: "numeric",
-				minute: "2-digit"
-			})
-			setTime(formatter.format(now))
-		}
-
-		updateClock() // Initial load
-		const interval = setInterval(updateClock, 1000) // Update every second
-
-		return () => clearInterval(interval)
-	}, [])
+		const interval = setInterval(() => setNow(new Date()), 1000);
+		return () => clearInterval(interval);
+	}, []);
 
 	return (
-		<div className={cn("flex", classNames)}>
+		<button
+			type="button"
+			className={cn("flex items-center hover:cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white hover:text-neutral-400 dark:hover:text-neutral-600", classNames)}
+			onClick={() => void saveFormat(nextClockFormat(format, navigator.language))}
+			disabled={!ready || saving}
+			title={label}
+			aria-label={`${time}. ${label}`}
+		>
 			<span className={cn("flex", digitStyle)}>{time}</span>
-			<span className={cn("flex", digitStyle)}>{oClockLabel}</span>
-		</div>
-	)
-}
+		</button>
+	);
+};
 
-export default Clock
+export default Clock;

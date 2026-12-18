@@ -14,7 +14,7 @@ export const DeleteAllAppsButton = () => {
 
 	return (
 		<Button
-			className="border border-neutral-200 dark:border-neutral-700 bg-white shadow-none text-neutral-800 dark:text-neutral-300 hover:border-rose-500 hover:text-rose-500 dark:hover:border-rose-500 dark:hover:text-rose-500 hover:cursor-pointer"
+			className="border border-neutral-400 dark:border-neutral-600 bg-white shadow-none text-neutral-800 dark:text-neutral-300 hover:border-rose-500 hover:text-rose-500 dark:hover:border-rose-500 dark:hover:text-rose-500 hover:cursor-pointer"
 			variant="ghost"
 			onClick={deleteAllApps}
 			title={chrome.i18n.getMessage("delete_all_apps", "Delete all apps")}
