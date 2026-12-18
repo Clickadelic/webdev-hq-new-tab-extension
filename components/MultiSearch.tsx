@@ -20,7 +20,7 @@ const MultiSearch = ({ classNames }: MultiSearchProps) => {
 	const [dropdownOpen, setDropdownOpen] = useState(false);
 	const dropdownRef = useRef<HTMLDivElement>(null);
 	// engines 3 = google default
-	const currentEngine = engines.find(e => e.url === searchEngine) ?? engines[3];
+	const currentEngine = engines.find(e => e.url === searchEngine) ?? engines[3]!;
 
 	const handleQueryChange = (e: React.ChangeEvent<HTMLInputElement>) => {
 		setSearchQuery(e.target.value);

@@ -36,7 +36,7 @@ export function createBackgroundImageService(
 		set: (values: Record<string, unknown>) => Promise<void>;
 	},
 	fetchImage: (path: string, fresh: boolean) => Promise<ImageResponse>,
-	today: () => string = () => new Date().toISOString().split("T")[0]
+	today: () => string = () => new Date().toISOString().split("T")[0] ?? ""
 ) {
 	const pending = new Map<string, Promise<ImageResponse>>();
 

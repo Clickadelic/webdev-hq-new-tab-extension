@@ -6,7 +6,8 @@ export function isDateFormat(value: unknown): value is DateFormat {
 }
 
 export function nextDateFormat(format: DateFormat): DateFormat {
-	return dateFormats[(dateFormats.indexOf(format) + 1) % dateFormats.length];
+	const nextIndex = (dateFormats.indexOf(format) + 1) % dateFormats.length;
+	return dateFormats[nextIndex] ?? "default";
 }
 
 export function formatDate(date: Date, format: DateFormat, locale: string): string {

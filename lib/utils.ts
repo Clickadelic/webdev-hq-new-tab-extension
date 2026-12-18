@@ -67,6 +67,9 @@ export const decodeJwt = (token: string): JwtPayload | null => {
 			return null;
 		}
 		const base64 = token.split(".")[1];
+		if (!base64) {
+			return null;
+		}
 		const json = atob(base64.replace(/-/g, "+").replace(/_/g, "/"));
 		return JSON.parse(json);
 	} catch {
