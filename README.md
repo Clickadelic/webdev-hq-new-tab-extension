@@ -1,4 +1,10 @@
-# WebDev HQ - Chrome Extension - powered by WXT
+# ![WebDev HQ Logo](./public/icon/32.png) WebDev HQ
+
+## A NewTab Google Chrome Extension
+
+![WebDev HQ Darkmode](./Screenshot-Darkmode.png)
+
+![WebDev HQ Lightmode](./Screenshot-Lightmode.png)
 
 A daily (NewTab) Chrome Extension for WebDevelopers and alike.
 
@@ -17,10 +23,6 @@ Use the shuffle button to load another background, or pin the current image to k
 -   - Seasonal, animals, cars, nature, futuristic, food, cocktails and dreams, places from above
 - custom image collections of Unsplash
 
-![WebDev HQ Darkmode](./Screenshot-Darkmode.png)
-
-![WebDev HQ Lightmode](./Screenshot-Lightmode.png)
-
 ## Custom image collections
 
 You can register your own image collection on https://unsplash.com and add the collection id to your tab.
@@ -32,3 +34,7 @@ Then add the collection id to the field. You can add up to 20 collections to the
 https://unsplash.com/de/kollektionen/oO4s2Tf-Avs/chrome-extension---herbst
 
 Example unsplash url with collection id, where <strong>oO4s2Tf-Avs</strong> is the collection id.
+
+## Brave browser
+
+This extension works in Brave Browser. Chaning an image takes a bit longer but should work as in Google Chrome.
