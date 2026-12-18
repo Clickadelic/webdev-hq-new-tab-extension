@@ -50,4 +50,4 @@ This extension works in Brave Browser. Chaning an image takes a bit longer but s
 
 ## Feedback and questions
 
-In case you have any feedback, open a ticket here or write us an e-mail to: <a href="mailto:info@webdev-hq.com">info@webdev-hq.com</a>
+In case you have any feedback, open an issue here (https://github.com/Clickadelic/webdev-hq-new-tab-extension/issues) or write us an e-mail to: <a href="mailto:info@webdev-hq.com">info@webdev-hq.com</a> with the details.
