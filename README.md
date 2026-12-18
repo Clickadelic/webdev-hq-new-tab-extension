@@ -27,4 +27,4 @@ You can register your own image collection on https://unsplash.com and add the c
 
 https://unsplash.com/de/kollektionen/oO4s2Tf-Avs/chrome-extension---herbst
 
-Example unsplash url with collection id, where oO4s2Tf-Avs is the collection id.
+Example unsplash url with collection id, where <strong>oO4s2Tf-Avs</strong> is the collection id.
