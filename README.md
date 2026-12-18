@@ -2,7 +2,7 @@
 
 ## A NewTab Google Chrome Extension
 
-<p align="center">[![GitHub Release](https://img.shields.io/github/v/release/Clickadelic/webdev-hq-new-tab-extension)](https://github.com/Clickadelic/webdev-hq-new-tab-extension/releases)</p>
+[![GitHub Release](https://img.shields.io/github/v/release/Clickadelic/webdev-hq-new-tab-extension)](https://github.com/Clickadelic/webdev-hq-new-tab-extension/releases)
 
 <table width="100%"  style="border-collapse: collapse; border: none;">
 	<tr>
