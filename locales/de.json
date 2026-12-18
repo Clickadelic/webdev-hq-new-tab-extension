@@ -207,6 +207,7 @@
 	"images_custom": { "message": "Eigene Sammlungen", "description": "Eigene Unsplash-Sammlungen." },
 	"images_custom_label": { "message": "Unsplash-Sammlungs-IDs", "description": "Eigene Sammlungs-IDs." },
 	"images_custom_help": { "message": "Gib bis zu 20 Sammlungs-IDs ein, durch Kommas getrennt.", "description": "Hilfe für eigene Sammlungs-IDs." },
+	"images_custom_link_more_information": { "message": "Weitere Informationen", "description": "Link zu weiteren Informationen über Unsplash-Sammlungen." },
 	"images_custom_invalid": { "message": "Gib 1 bis 20 gültige Sammlungs-IDs mit Buchstaben, Zahlen, Bindestrichen oder Unterstrichen ein.", "description": "Fehler bei ungültigen Sammlungs-IDs." },
 	"images_save": { "message": "Sammlungen speichern", "description": "Eigene Sammlungen speichern." },
 	"images_storage_error": { "message": "Die Bildeinstellungen konnten nicht geladen oder gespeichert werden. Bitte versuche es erneut.", "description": "Fehler beim Speichern der Bildeinstellungen." },

@@ -247,6 +247,10 @@
 		"message": "Saisissez jusqu'à 20 ID de collection, séparés par des virgules.",
 		"description": "Custom collection IDs help."
 	},
+	"images_custom_link_more_information": {
+		"message": "Plus d'informations",
+		"description": "Link to more information about Unsplash collections."
+	},
 	"images_custom_invalid": {
 		"message": "Saisissez entre 1 et 20 ID de collection valides à l'aide de lettres, chiffres, tirets ou traits de soulignement.",
 		"description": "Custom collection validation error."

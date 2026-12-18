@@ -223,6 +223,7 @@
 	"images_custom": { "message": "Custom collections", "description": "Custom Unsplash collections." },
 	"images_custom_label": { "message": "Unsplash collection IDs", "description": "Custom collection IDs label." },
 	"images_custom_help": { "message": "Enter up to 20 collection IDs, separated by commas.", "description": "Custom collection IDs help." },
+	"images_custom_link_more_information": { "message": "More information", "description": "Link to more information about Unsplash collections." },
 	"images_custom_invalid": { "message": "Enter 1 to 20 valid collection IDs using letters, numbers, hyphens or underscores.", "description": "Custom collection validation error." },
 	"images_save": { "message": "Save collections", "description": "Save custom collections." },
 	"images_storage_error": { "message": "Image settings could not be loaded or saved. Please try again.", "description": "Image settings storage error." },

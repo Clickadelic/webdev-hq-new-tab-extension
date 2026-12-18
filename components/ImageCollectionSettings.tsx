@@ -4,6 +4,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { defaultImageSelection, isImageSelection, parseCollectionIds, type ImageSelection, type NamedCollection } from "@/lib/image-collections";
+import { Link } from "lucide-react";
 
 function selectionValue(selection: ImageSelection): string {
 	return selection.type === "custom" ? "custom" : `${selection.type}:${selection.value}`;
@@ -142,7 +143,8 @@ export function ImageCollectionSettings() {
 			{choice === "custom" && (
 				<form className="flex flex-col gap-3" onSubmit={saveCustom}>
 					<Label htmlFor="custom-image-collections">{chrome.i18n.getMessage("images_custom_label")}</Label>
-					<p className="text-sm text-muted-foreground">{chrome.i18n.getMessage("images_custom_help")}</p>
+					<p className="text-sm text-muted-foreground">{chrome.i18n.getMessage("images_custom_help")} <a href="https://webdev-hq.com/chrome-extensions/new-tab-extension" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">{chrome.i18n.getMessage("images_custom_link_more_information", "More information")}</a>.</p>
+
 					<Input id="custom-image-collections" value={customIds} onChange={event => setCustomIds(event.target.value)} placeholder="123456, AbCdEf" aria-invalid={!!error} />
 					<Button type="submit" disabled={saving}>{chrome.i18n.getMessage("images_save")}</Button>
 				</form>

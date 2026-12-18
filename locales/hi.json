@@ -247,6 +247,10 @@
 		"message": "कॉमा से अलग करके अधिकतम 20 कलेक्शन ID दर्ज करें।",
 		"description": "Custom collection IDs help."
 	},
+	"images_custom_link_more_information": {
+		"message": "अधिक जानकारी",
+		"description": "Link to more information about Unsplash collections."
+	},
 	"images_custom_invalid": {
 		"message": "अक्षरों, संख्याओं, हाइफ़न या अंडरस्कोर का उपयोग करके 1 से 20 मान्य कलेक्शन ID दर्ज करें।",
 		"description": "Custom collection validation error."
