@@ -8,4 +8,23 @@ In Settings, choose the current season, a specific season, or a collection provi
 
 Use the shuffle button to load another background, or pin the current image to keep it across tabs and days. Shuffling successfully or changing collections unpins the image; if shuffling fails, the pin is kept. Shuffle requires the accompanying API update that supports `fresh=1`.
 
-![WebDev HQ Service API](./Screenshot.png)
+## Features🧮
+
+- Editable quick access / shortcuts
+- Sorting per drag and drop
+- different time and date formats (24 H, am/pm)
+- Selectable categories for background images, which change on a daily basis
+-   - Seasonal, animals, cars, nature, futuristic, food, cocktails and dreams, places from above
+- custom image collections of Unsplash
+
+![WebDev HQ Darkmode](./Screenshot-Darkmode.png)
+
+![WebDev HQ Lightmode](./Screenshot-Lightmode.png)
+
+## Custom image collections
+
+You can register your own image collection on https://unsplash.com and add the collection id to your tab.
+
+https://unsplash.com/de/kollektionen/oO4s2Tf-Avs/chrome-extension---herbst
+
+Example unsplash url with collection id, where oO4s2Tf-Avs is the collection id.
