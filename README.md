@@ -2,9 +2,9 @@
 
 ## A NewTab Google Chrome Extension
 
-<img src="Screenshot-Darkmode.png" width="200" height="200" alt="Darkmode Screenshot" />
+<img src="Screenshot-Darkmode.png" width="400" height="auto" alt="Darkmode Screenshot" />
 
-<img src="Screenshot-Lightmode.png" width="200" height="200" alt="Lightmode Screenshot" />
+<img src="Screenshot-Lightmode.png" width="400" height="auto" alt="Lightmode Screenshot" />
 
 A daily (NewTab) Chrome Extension for WebDevelopers and alike.
 
