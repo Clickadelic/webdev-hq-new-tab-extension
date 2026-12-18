@@ -2,7 +2,7 @@
 
 ## A NewTab Google Chrome Extension
 
-<table width="100%" border="0">
+<table width="100%" border="collapse">
 	<tr>
 		<td>
 			<img src="Screenshot-Darkmode.png" width="400" height="auto" alt="Darkmode Screenshot" />
