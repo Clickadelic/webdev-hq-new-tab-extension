@@ -1,6 +1,6 @@
 # ![WebDev HQ Logo](./public/icon/32.png) WebDev HQ
 
-## A NewTab Google Chrome Extension
+## A NewTab Google Chrome Extension [![GitHub Release](https://img.shields.io/github/v/release/Clickadelic/webdev-hq-new-tab-extension)](https://github.com/Clickadelic/webdev-hq-new-tab-extension/releases)
 
 <table width="100%" border="collapse">
 	<tr>
