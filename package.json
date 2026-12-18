@@ -2,7 +2,7 @@
 	"name": "WebDev HQ - NewTab",
 	"description": "A new tab extension for you to improve your search experience and surf starting point.",
 	"private": true,
-	"version": "0.0.25",
+	"version": "1.0.0",
 	"type": "module",
 	"scripts": {
 		"debug": "wxt prepare --debug",

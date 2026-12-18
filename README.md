@@ -2,9 +2,20 @@
 
 ## A NewTab Google Chrome Extension
 
-![WebDev HQ Darkmode](./Screenshot-Darkmode.png)
+[![GitHub Release](https://img.shields.io/github/v/release/Clickadelic/webdev-hq-new-tab-extension)](https://github.com/Clickadelic/webdev-hq-new-tab-extension/releases)
 
-![WebDev HQ Lightmode](./Screenshot-Lightmode.png)
+<table width="100%"  style="border-collapse: collapse; border: none;">
+	<tr>
+		<td>
+			<img src="Screenshot-Darkmode.png" width="400" height="auto" alt="Darkmode Screenshot" />
+			<p>Darkmode</p>
+		</td>
+		<td>
+			<img src="Screenshot-Lightmode.png" width="400" height="auto" alt="Lightmode Screenshot" />
+			<p>Lightmode</p>
+		</td>
+	</tr>
+</table>
 
 A daily (NewTab) Chrome Extension for WebDevelopers and alike.
 
@@ -38,3 +49,7 @@ Example unsplash url with collection id, where <strong>oO4s2Tf-Avs</strong> is t
 ## Brave browser
 
 This extension works in Brave Browser. Chaning an image takes a bit longer but should work as in Google Chrome.
+
+## Feedback and questions
+
+In case you have any feedback, open an issue here (https://github.com/Clickadelic/webdev-hq-new-tab-extension/issues) or write us an e-mail to: <a href="mailto:info@webdev-hq.com">info@webdev-hq.com</a> with the details.
