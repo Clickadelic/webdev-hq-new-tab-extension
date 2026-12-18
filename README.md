@@ -47,3 +47,7 @@ Example unsplash url with collection id, where <strong>oO4s2Tf-Avs</strong> is t
 ## Brave browser
 
 This extension works in Brave Browser. Chaning an image takes a bit longer but should work as in Google Chrome.
+
+## Feedback and questions
+
+In case you have any feedback, open a ticket here or write us an e-mail to: <a href="mailto:info@webdev-hq.com">info@webdev-hq.com</a>
