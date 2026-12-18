@@ -1,61 +1,35 @@
-import { defaultImageSelection, imageRequestPath, isImageSelection } from "@/lib/image-collections";
-
-interface ImageResponse {
-	data: {
-		urls: { raw?: string; full?: string; regular?: string; small?: string; thumb?: string };
-		user?: { name?: string; links?: { html?: string } };
-		links?: { html?: string };
-	};
-}
+import { createBackgroundImageService, type ImageResponse } from "@/lib/background-images";
 
 export default defineBackground(() => {
 	const apiBase = `${import.meta.env.WXT_HOMEPAGE_URL}/api/${import.meta.env.WXT_API_VERSION ?? "v1"}/unsplash/image`;
-	const pending = new Map<string, Promise<ImageResponse>>();
-
-	async function fetchImage(): Promise<ImageResponse> {
-		const stored = await chrome.storage.local.get(["imageSelection", "imageCache"]);
-		const imageSelection = stored.imageSelection ?? defaultImageSelection;
-		if (!isImageSelection(imageSelection)) throw new Error("Invalid saved image selection");
-		const imageCache = stored.imageCache as { key: string; response: ImageResponse } | undefined;
-		const today = new Date().toISOString().split("T")[0];
-		const path = imageRequestPath(imageSelection);
-		const key = `${today}:${path}`;
-		if (imageCache?.key === key) return imageCache.response;
-
-		const existing = pending.get(key);
-		if (existing) return existing;
-
-		const request = (async () => {
-			const response = await fetch(`${apiBase}/${path}`);
-			if (!response.ok) throw new Error(`Image service returned ${response.status}`);
-			const json: ImageResponse = await response.json();
-			if (!json?.data?.urls || !(json.data.urls.full || json.data.urls.raw || json.data.urls.regular)) {
-				throw new Error("Invalid image service response");
-			}
-			await chrome.storage.local.set({ imageCache: { key, response: json } });
-			return json;
-		})();
-		pending.set(key, request);
-		try {
-			return await request;
-		} finally {
-			pending.delete(key);
+	const images = createBackgroundImageService(chrome.storage.local, async (path, fresh) => {
+		const url = new URL(`${apiBase}/${path}`);
+		if (fresh) url.searchParams.set("fresh", "1");
+		const response = await fetch(url, { cache: "no-store" });
+		if (!response.ok) throw new Error(`Image service returned ${response.status}`);
+		const json: ImageResponse = await response.json();
+		if (!json?.data?.urls || !(json.data.urls.full || json.data.urls.raw || json.data.urls.regular)) {
+			throw new Error("Invalid image service response");
 		}
-	}
+		return json;
+	});
 
 	chrome.runtime.onInstalled.addListener(() => {
-		fetchImage().catch(error => console.error("Error fetching background image:", error));
+		images.getImage().catch(error => console.error("Error fetching background image:", error));
 	});
 
 	chrome.tabs.onUpdated.addListener((_tabId, changeInfo) => {
 		if (changeInfo.status === "complete") {
-			fetchImage().catch(error => console.error("Error updating background image:", error));
+			images.getImage().catch(error => console.error("Error updating background image:", error));
 		}
 	});
 
 	chrome.runtime.onMessage.addListener((message, _sender, sendResponse) => {
-		if (message.action === "getRandomImage") {
-			fetchImage()
+		if (message.action === "getRandomImage" || message.action === "shuffleImage") {
+			images.getImage(message.action === "shuffleImage" ? {
+				shuffle: true,
+				currentUrl: typeof message.currentUrl === "string" ? message.currentUrl : undefined
+			} : {})
 				.then(sendResponse)
 				.catch(error => {
 					console.error("Error fetching background image:", error);

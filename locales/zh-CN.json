@@ -271,6 +271,10 @@
 		"message": "重试",
 		"description": "Retry loading collections."
 	},
+	"images_shuffle": { "message": "更换背景图片", "description": "Shuffle background image button." },
+	"images_pin": { "message": "固定背景图片", "description": "Keep the current background image." },
+	"images_unpin": { "message": "取消固定背景图片", "description": "Resume changing background images." },
+	"images_shuffle_error": { "message": "无法加载其他背景图片，请重试。", "description": "Image shuffle error." },
 	"clock_format_toggle": {
 		"message": "切换 12 小时制和 24 小时制",
 		"description": "Button to change the clock format."

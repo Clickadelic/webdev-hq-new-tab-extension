@@ -7,6 +7,7 @@ import MultiSearch from "@/components/MultiSearch";
 import UserApps from "@/components/UserApps";
 import { ThemeProvider } from "@/components/ThemeProvider";
 import { Toaster } from "@/components/ui/sonner";
+import ImageControls from "@/components/ImageControls";
 import SettingsSheet from "@/components/SettingsSheet";
 
 const App = () => {
@@ -22,6 +23,7 @@ const App = () => {
 				<MultiSearch classNames="w-full max-w-275 my-3 mx-auto bg-white/30 p-1 rounded backdrop-blur dark:bg-neutral-900/30" />
 				<UserApps className="w-full max-w-275 mx-auto" />
 				<SettingsSheet />
+				<ImageControls />
 				<Toaster className="dark:bg-neutral-900" />
 			</BackgroundImage>
 		</ThemeProvider>

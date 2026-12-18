@@ -22,8 +22,8 @@ export default function SettingsSheet(){
 	return (
 		<Sheet>
 			<SheetTrigger asChild>
-				<Button variant="subtle" className="absolute bottom-8 right-8 size-12 rounded-full bg-white/30 dark:bg-neutral-900/30">
-					<div className="bg-white dark:bg-neutral-900 rounded-full p-3 text-neutral-900 dark:text-white">
+				<Button variant="subtle" className="absolute bottom-8 right-8 size-12 rounded-full bg-white/30 text-neutral-900 hover:text-primary dark:bg-neutral-900/30 dark:text-white dark:hover:text-primary">
+					<div className="bg-white dark:bg-neutral-900 rounded-full p-3">
 						<GoGear />
 					</div>
 				</Button>

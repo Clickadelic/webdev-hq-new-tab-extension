@@ -63,8 +63,12 @@ export function ImageCollectionSettings() {
 		setSaving(true);
 		setError("");
 		try {
+			const stored = await chrome.storage.local.get("imageSelection");
+			const previous = stored.imageSelection ?? defaultImageSelection;
+			if (!isImageSelection(previous)) throw new Error("Invalid saved image selection");
 			await chrome.storage.local.set({
 				imageSelection: selection,
+				...(previous.type !== selection.type || previous.value !== selection.value ? { pinnedImage: null } : {}),
 				...(custom === undefined ? {} : { customCollectionIds: custom })
 			});
 			setChoice(selectionValue(selection));

@@ -271,6 +271,10 @@
 		"message": "पुनः प्रयास करें",
 		"description": "Retry loading collections."
 	},
+	"images_shuffle": { "message": "बैकग्राउंड इमेज बदलें", "description": "Shuffle background image button." },
+	"images_pin": { "message": "बैकग्राउंड इमेज पिन करें", "description": "Keep the current background image." },
+	"images_unpin": { "message": "बैकग्राउंड इमेज अनपिन करें", "description": "Resume changing background images." },
+	"images_shuffle_error": { "message": "दूसरी बैकग्राउंड इमेज लोड नहीं हो सकी। कृपया पुनः प्रयास करें।", "description": "Image shuffle error." },
 	"clock_format_toggle": {
 		"message": "12 और 24 घंटे के प्रारूप के बीच बदलें",
 		"description": "Button to change the clock format."
