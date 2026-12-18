@@ -6,9 +6,11 @@
 	<tr>
 		<td>
 			<img src="Screenshot-Darkmode.png" width="400" height="auto" alt="Darkmode Screenshot" />
+			<p style="text-align:center">Darkmode</p>
 		</td>
 		<td>
 			<img src="Screenshot-Lightmode.png" width="400" height="auto" alt="Lightmode Screenshot" />
+			<p style="text-align:center">Lightmode</p>
 		</td>
 	</tr>
 </table>
