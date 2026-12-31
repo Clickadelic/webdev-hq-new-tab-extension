@@ -94,7 +94,7 @@ const BackgroundImage = ({ classNames, creditsPosition, children }: BackgroundIm
 			/>
 			<div className="relative z-10 min-h-screen">{children}</div>
 			{credit && (
-				<div className={creditsPosition === "center" ? "absolute bottom-4 left-1/2 z-20 -translate-x-1/2" : "absolute bottom-4 left-4 z-20"}>
+				<div className={cn("bg-white/30 dark:bg-neutral-900/30 backdrop-blur px-3 py-2 rounded", creditsPosition === "center" ? "absolute bottom-4 left-1/2 z-20 -translate-x-1/2" : "absolute bottom-4 left-4 z-20")}>
 					<p className="text-xs text-white space-x-1">
 						<a href={credit.unsplashUrl} target="_blank" rel="noreferrer" className="underline hover:text-blue-600">
 							{chrome.i18n.getMessage("photo_by", "Photo by")}
