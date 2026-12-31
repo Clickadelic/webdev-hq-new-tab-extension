@@ -9,6 +9,7 @@ import { ThemeProvider } from "@/components/ThemeProvider";
 import { Toaster } from "@/components/ui/sonner";
 import ImageControls from "@/components/ImageControls";
 import SettingsSheet from "@/components/SettingsSheet";
+import DeleteHistoryButton from "@/components/DeleteHistoryButton";
 
 const App = () => {
 	return (
@@ -24,6 +25,7 @@ const App = () => {
 				<UserApps className="w-full max-w-275 mx-auto" />
 				<SettingsSheet />
 				<ImageControls />
+				<DeleteHistoryButton />
 				<Toaster className="dark:bg-neutral-900" />
 			</BackgroundImage>
 		</ThemeProvider>

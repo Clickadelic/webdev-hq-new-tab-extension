@@ -237,5 +237,8 @@
 	"date_format_toggle": { "message": "Change date format", "description": "Button to cycle through date formats." },
 	"date_format_storage_error": { "message": "The date format could not be loaded or saved.", "description": "Date format storage error." },
 	"clock_format_toggle": { "message": "Switch between 12-hour and 24-hour time", "description": "Button to change the clock format." },
-	"clock_format_storage_error": { "message": "The clock format could not be loaded or saved.", "description": "Clock format storage error." }
+	"clock_format_storage_error": { "message": "The clock format could not be loaded or saved.", "description": "Clock format storage error." },
+	"delete_user_history": { "message": "Delete user history", "description": "Button to delete user history." },
+	"user_history_deleted": { "message": "User history deleted.", "description": "Success message after deleting user history." },
+	"user_history_delete_error": { "message": "Could not delete user history. Please try again.", "description": "Error message when user history could not be deleted." }
 }

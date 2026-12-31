@@ -50,5 +50,16 @@ export default defineBackground(() => {
 				});
 			return true;
 		}
+		if(message.action === "deleteUserHistory") {
+			chrome.storage.local.remove("userHistory", () => {
+				if (chrome.runtime.lastError) {
+					console.error("Error deleting user history:", chrome.runtime.lastError);
+					sendResponse({ error: "delete_failed" });
+				} else {
+					sendResponse({ success: true });
+				}
+			});
+			return true;
+		}
 	});
 });

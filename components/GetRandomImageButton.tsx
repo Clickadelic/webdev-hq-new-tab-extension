@@ -42,8 +42,8 @@ export const GetRandomImageButton = () => {
 	}
 
 	return (
-		<Button onClick={handleClick} variant="secondary" className="flex gap-2 items-center shadow-md hover:scale-105 transition-transform duration-200" aria-label="Refresh Background Image">
-			<RefreshCcw className="w-4 h-4" />
+		<Button onClick={handleClick} variant="secondary" className="flex gap-2 items-center shadow-md hover:scale-105 transition-transform duration-200" aria-label={chrome.i18n.getMessage("refreshBackgroundImage")}>
+			<RefreshCcw className="size-4" />
 		</Button>
 	)
 }
