@@ -287,7 +287,8 @@
 		"message": "无法加载或保存时钟格式。",
 		"description": "Clock format storage error."
 	},
-	"delete_user_history": { "message": "删除用户历史记录", "description": "删除用户历史记录的按钮。" },
-	"user_history_deleted": { "message": "用户历史记录已删除。", "description": "删除用户历史记录后的成功提示。" },
-	"user_history_delete_error": { "message": "无法删除用户历史记录，请重试。", "description": "无法删除用户历史记录时显示的错误提示。" }
+	"delete_user_history": { "message": "删除浏览历史记录", "description": "删除浏览历史记录的按钮。" },
+	"user_history_delete_confirm": { "message": "删除所有浏览历史记录？此操作无法撤销。", "description": "删除所有浏览历史记录前的确认提示。" },
+	"user_history_deleted": { "message": "浏览历史记录已删除。", "description": "删除浏览历史记录后的成功提示。" },
+	"user_history_delete_error": { "message": "无法删除浏览历史记录，请重试。", "description": "无法删除浏览历史记录时显示的错误提示。" }
 }
