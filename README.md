@@ -27,6 +27,8 @@ Use the shuffle button to load another background, or pin the current image to k
 
 The history button deletes all browser browsing history after confirmation. It does not remove bookmarks or search suggestions.
 
+The extension requests `history` for this button, `storage` for saved settings and image data, and access to `webdev-hq.com` for the image API.
+
 ## Features🧮
 
 - Editable quick access / shortcuts

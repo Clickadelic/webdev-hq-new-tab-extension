@@ -23,8 +23,7 @@ export default defineConfig({
 			48: "icon/48.png",
 			128: "icon/128.png"
 		},
-		permissions: ["activeTab", "bookmarks", "contextMenus", "cookies", "downloads", "history", "management", "tabs", "tabGroups", "topSites", "storage"],
-		// host_permissions: ["<all_urls>"],
+		permissions: ["history", "storage"],
 		host_permissions: ["https://webdev-hq.com/*"],
 		background: {
 			service_worker: "background.js"
