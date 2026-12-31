@@ -286,5 +286,8 @@
 	"clock_format_storage_error": {
 		"message": "Impossible de charger ou d'enregistrer le format de l'heure.",
 		"description": "Clock format storage error."
-	}
+	},
+	"delete_user_history": { "message": "Supprimer l'historique utilisateur", "description": "Bouton pour supprimer l'historique utilisateur." },
+	"user_history_deleted": { "message": "Historique utilisateur supprimé.", "description": "Confirmation après la suppression de l'historique utilisateur." },
+	"user_history_delete_error": { "message": "Impossible de supprimer l'historique utilisateur. Veuillez réessayer.", "description": "Erreur lors de la suppression de l'historique utilisateur." }
 }

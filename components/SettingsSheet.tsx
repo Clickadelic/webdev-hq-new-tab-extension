@@ -22,7 +22,7 @@ export default function SettingsSheet(){
 	return (
 		<Sheet>
 			<SheetTrigger asChild>
-				<Button variant="subtle" className="absolute bottom-8 right-8 size-12 rounded-full bg-white/30 text-neutral-900 hover:text-primary dark:bg-neutral-900/30 dark:text-white dark:hover:text-primary">
+				<Button variant="subtle" className="absolute bottom-8 right-8 size-12 rounded-full bg-white/30 text-neutral-900 hover:text-primary dark:bg-neutral-900/30 dark:text-white dark:hover:text-primary" title={chrome.i18n.getMessage("settings_title")}>
 					<div className="bg-white dark:bg-neutral-900 rounded-full p-3">
 						<GoGear />
 					</div>
