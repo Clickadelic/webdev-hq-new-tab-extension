@@ -287,7 +287,8 @@
 		"message": "घड़ी का प्रारूप लोड या सहेजा नहीं जा सका।",
 		"description": "Clock format storage error."
 	},
-	"delete_user_history": { "message": "उपयोगकर्ता इतिहास हटाएं", "description": "उपयोगकर्ता इतिहास हटाने का बटन।" },
-	"user_history_deleted": { "message": "उपयोगकर्ता इतिहास हटा दिया गया।", "description": "उपयोगकर्ता इतिहास हटाने के बाद सफलता संदेश।" },
-	"user_history_delete_error": { "message": "उपयोगकर्ता इतिहास नहीं हटाया जा सका। कृपया पुनः प्रयास करें।", "description": "उपयोगकर्ता इतिहास न हट पाने पर त्रुटि संदेश।" }
+	"delete_user_history": { "message": "ब्राउज़िंग इतिहास हटाएं", "description": "ब्राउज़िंग इतिहास हटाने का बटन।" },
+	"user_history_delete_confirm": { "message": "सारा ब्राउज़िंग इतिहास हटाएं? इसे वापस नहीं लाया जा सकता।", "description": "सारा ब्राउज़िंग इतिहास हटाने से पहले पुष्टि।" },
+	"user_history_deleted": { "message": "ब्राउज़िंग इतिहास हटा दिया गया।", "description": "ब्राउज़िंग इतिहास हटाने के बाद सफलता संदेश।" },
+	"user_history_delete_error": { "message": "ब्राउज़िंग इतिहास नहीं हटाया जा सका। कृपया पुनः प्रयास करें।", "description": "ब्राउज़िंग इतिहास न हट पाने पर त्रुटि संदेश।" }
 }

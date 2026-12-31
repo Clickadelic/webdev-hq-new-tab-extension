@@ -50,8 +50,8 @@ export default defineBackground(() => {
 				});
 			return true;
 		}
-		if(message.action === "deleteUserHistory") {
-			chrome.storage.local.remove("userHistory", () => {
+		if (message.action === "deleteUserHistory") {
+			chrome.history.deleteAll(() => {
 				if (chrome.runtime.lastError) {
 					console.error("Error deleting user history:", chrome.runtime.lastError);
 					sendResponse({ error: "delete_failed" });

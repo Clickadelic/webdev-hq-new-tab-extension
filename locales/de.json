@@ -222,7 +222,8 @@
 	"date_format_storage_error": { "message": "Das Datumsformat konnte nicht geladen oder gespeichert werden.", "description": "Fehler beim Speichern des Datumsformats." },
 	"clock_format_toggle": { "message": "Zwischen 12- und 24-Stunden-Format wechseln", "description": "Schaltfläche zum Wechseln des Uhrzeitformats." },
 	"clock_format_storage_error": { "message": "Das Uhrzeitformat konnte nicht geladen oder gespeichert werden.", "description": "Fehler beim Speichern des Uhrzeitformats." },
-	"delete_user_history": { "message": "Verlauf löschen", "description": "Schaltfläche zum Löschen des Verlaufs." },
-	"user_history_deleted": { "message": "Verlauf gelöscht.", "description": "Erfolgsmeldung nach dem Löschen des Verlaufs." },
-	"user_history_delete_error": { "message": "Der Verlauf konnte nicht gelöscht werden. Bitte versuche es erneut.", "description": "Fehlermeldung, wenn der Verlauf nicht gelöscht werden konnte." }
+	"delete_user_history": { "message": "Browserverlauf löschen", "description": "Schaltfläche zum Löschen des Browserverlaufs." },
+	"user_history_delete_confirm": { "message": "Den gesamten Browserverlauf löschen? Dies kann nicht rückgängig gemacht werden.", "description": "Bestätigung vor dem Löschen des gesamten Browserverlaufs." },
+	"user_history_deleted": { "message": "Browserverlauf gelöscht.", "description": "Erfolgsmeldung nach dem Löschen des Browserverlaufs." },
+	"user_history_delete_error": { "message": "Der Browserverlauf konnte nicht gelöscht werden. Bitte versuche es erneut.", "description": "Fehlermeldung, wenn der Browserverlauf nicht gelöscht werden konnte." }
 }

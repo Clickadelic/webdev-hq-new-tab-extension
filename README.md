@@ -25,6 +25,8 @@ In Settings, choose the current season, a specific season, or a collection provi
 
 Use the shuffle button to load another background, or pin the current image to keep it across tabs and days. Shuffling successfully or changing collections unpins the image; if shuffling fails, the pin is kept. Shuffle requires the accompanying API update that supports `fresh=1`.
 
+The history button deletes all browser browsing history after confirmation. It does not remove bookmarks or search suggestions.
+
 ## Features🧮
 
 - Editable quick access / shortcuts

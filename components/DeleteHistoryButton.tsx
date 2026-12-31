@@ -9,6 +9,8 @@ export default function DeleteHistoryButton() {
 	const label = chrome.i18n.getMessage("delete_user_history");
 
 	const deleteUserHistory = async () => {
+		if (!window.confirm(chrome.i18n.getMessage("user_history_delete_confirm"))) return;
+
 		setBusy(true);
 		try {
 			const response = await chrome.runtime.sendMessage({ action: "deleteUserHistory" });
