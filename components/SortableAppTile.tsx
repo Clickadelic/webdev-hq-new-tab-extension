@@ -32,7 +32,7 @@ export const SortableAppTile = ({ app, onEdit, onDelete }: SortableAppTileProps)
 			ref={setNodeRef}
 			style={style}
 			key={app.id}
-			className="size-17.5 z-10 relative bg-white dark:bg-neutral-900 pt-1 rounded transition-colors duration-150 ease-in-out border-transparent hover:border-primary hover:text-primary hover:cursor-pointer"
+			className="size-17 z-10 relative bg-white dark:bg-neutral-900 pt-1 rounded transition-colors duration-150 ease-in-out border border-transparent hover:border-primary hover:text-primary hover:cursor-pointer dark:hover:border-primary"
 		>
 			<div
 				className="drag-handle absolute top-1 left-6 w-5 h-1.25 bg-neutral-200 dark:bg-neutral-700 dark:hover:bg-neutral-600 inline-flex z-100 text-neutral-600 dark:text-neutral-300 rounded hover:cursor-move"
